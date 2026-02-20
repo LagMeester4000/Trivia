@@ -33,3 +33,11 @@ Now you can open your browser and go to:
 http://localhost:5173
 ```
 If the API is running then you should be able to do a quiz.
+
+### Tests
+The API has unit tests.
+To run the tests, run these commands:
+```
+cd Trivia
+dotnet test
+```
