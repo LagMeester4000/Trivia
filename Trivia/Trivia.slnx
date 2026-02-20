@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Trivia.Api/Trivia.Api.csproj" />
+  <Project Path="Trivia.UnitTests/Trivia.UnitTests.csproj" />
+</Solution>
